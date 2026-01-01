@@ -78,7 +78,7 @@ What would you like to do?
                     print ("Shin- Oh no! You lose 2 coins!")
 
                 print (f"Your number of coins is {coins}")
-                again = input ("Would you like to spin again? (y/n)")
+                again = input ("Would you like to shake again? (y/n)")
                 if again != "y":
                     print ("Thank you for playing Spin the Dreidel!")
                     break
@@ -187,4 +187,5 @@ while True:
         break
 
     else:
+
         print("Oops! Invalid entry \nPlease pick one of the following options:")
